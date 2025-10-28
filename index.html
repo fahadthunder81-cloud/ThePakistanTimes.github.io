@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome to My Website</title>
+  <style>
+    body {font-family: sans-serif; margin: 0; background: #fafafa; color: #222; text-align: center;}
+    header {background: #0b74de; color: white; padding: 40px 20px;}
+    main {padding: 20px;}
+    footer {background: #eee; padding: 10px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>Made free with GitHub Pages 🚀</p>
+  </header>
+  <main>
+    <h2>About</h2>
+    <p>This is my first free website. I can edit this text anytime.</p>
+  </main>
+  <footer>
+    &copy; <span id="year"></span> Your Name
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
